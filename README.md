@@ -1,60 +1,97 @@
-# Insurance Claims Analysis — South African Dataset
+# Ubuntu Insurance Claims Analysis 
 
 **Author:** Mzwakhe Sefo  
 **Date:** June 2026  
 **Tools:** SQL (Databricks) | Power BI | Jupyter Notebook
 
+# Insurance Claims Analysis 🇿🇦
+
+> **Analyzing 481 South African insurance claims to identify fraud patterns, operational control failures, and insurer financial performance using SQL, Python, and Power BI.**
+
+## 🛠️ Tools
+
+`SQL (Databricks)` • `Python` • `Power BI` • `Jupyter Notebook`
+
 ---
 
-## Project Overview
+## 📊 Dashboard Preview
 
-This project performs exploratory data analysis (EDA), data cleaning, and fraud risk assessment on a South African insurance claims dataset from DataForge Africa. The analysis covers 481 insurance claims across 2024–2025, identifying key fraud patterns, control failures, and financial performance metrics.
 
-**Key Finding:** 12.9% fraud rate concentrated in KwaZulu-Natal, Funeral/Home policies, and 18–24 age group. Additionally, 25 approved claims exist on lapsed (inactive) policies, indicating a critical control gap in claims adjudication.
+![Dashboard Preview](images/dashboard.png)
 
-## Methodology
+---
 
-### Data Cleaning Process
-1. Load raw CSV → 481 records, 15 columns
-2. Identify nulls, duplicates, inconsistent casing
-3. Remove 62 duplicate rows (Customer_ID based)
-4. Normalise categorical fields using CASE statements
-5. Parse 4 date formats using COALESCE
-6. Strip currency symbols and cast to numeric
-7. Filter outliers (age < 18 or > 120)
-8. Final clean dataset: 481 records
+## 🎯 Business Problem
 
-## Key Findings
+Insurance companies need to detect fraud, prevent invalid claim approvals, and monitor profitability. This project analyzes insurance claims data to uncover operational risks, evaluate financial performance, and provide data-driven business recommendations.
 
-### 1. Lapsed Policy Control Failure
-- **25 approved claims on lapsed (inactive) policies** totalling R589,186
-- 2 of these are also fraud-flagged
-- **Implication:** Claims adjudication system does not validate policy status before approval
+---
 
-### 2. Fraud Concentration
-| Dimension | Risk |
-|---|---|
-| **Province** | KwaZulu-Natal: 22.2% fraud rate |
-| **Product** | Funeral: 22%, Home: 21.2% |
-| **Age Group** | 18–24: 18.9% fraud rate |
+## 🔍 Project Workflow
 
-### 3. Financial Health
-- Loss Ratio: **70.73%** (healthy — insurer profitable on claims)
-- Total Premiums: R15.53M
-- Total Claims: R10.98M
-- Claim Approval Rate: 64.28%
+```text
+Raw Data
+    ↓
+Data Cleaning (Python)
+    ↓
+EDA & SQL Analysis
+    ↓
+Business Insights
+    ↓
+Power BI Dashboard
+    ↓
+Recommendations
+```
 
-### 4. Seasonal Pattern
-- Claims peak in **March and October**
-- Trough in June–July and December
-- Suggests operational resource planning opportunity
+---
 
-### Data Validation
-1. Confirm premium payment frequency (monthly, quarterly, annual) to refine Loss Ratio
-2. Re-run Policy_Status normalisation UPDATE on production database
-3. Investigate Cancelled + Approved claims for same control failure pattern
+## 📈 Key Business Metrics
 
-### Future Analysis
-- Build a fraud risk score combining province, age, and policy type
-- Add claims adjuster dimension to identify individual-level approval patterns
-- Expand dataset with policy inception dates for improved MonthsActive precision
+| Metric | Result |
+|:---------------------------|-------:|
+| Claims Analysed | **481** |
+| Fraud Rate | **12.9%** |
+| Loss Ratio | **70.73%** |
+| Claims Approval Rate | **64.28%** |
+| Premium Revenue | **R15.53M** |
+| Claims Paid | **R10.98M** |
+| Approved Lapsed Claims | **25** |
+| Value of Lapsed Claims | **R589,186** |
+
+---
+
+## 💡 Key Insights
+
+- 🚩 **25 approved claims** were paid on inactive policies, highlighting a critical control weakness.
+- 📍 **KwaZulu-Natal** recorded the highest fraud rate.
+- 🏠 **Funeral** and **Home** insurance products showed the greatest fraud exposure.
+- 📅 Claims peaked during **March** and **October**, supporting operational resource planning.
+
+---
+
+## 📁 Repository Structure
+
+```text
+insurance-claims-analysis/
+│
+├── dashboard/
+├── data/
+│   ├── raw/
+│   └── processed/
+├── images/
+├── notebooks/
+├── report/
+└── README.md
+```
+
+---
+
+## 🚀 Technologies
+
+- SQL (Databricks)
+- Python
+- Pandas
+- Jupyter Notebook
+- Power BI
+
+---
