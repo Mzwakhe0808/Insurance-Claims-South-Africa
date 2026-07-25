@@ -1,7 +1,7 @@
 # Ubuntu Insurance Claims Analysis 
 
 **Author:** Mzwakhe Sefo  
-**Date:** June 2026  
+**Date:** May 2026  
 **Tools:** SQL (Databricks) | Power BI | Jupyter Notebook
 
 # Insurance Claims Analysis
@@ -31,8 +31,6 @@ Insurance companies need to detect fraud, prevent invalid claim approvals, and m
 
 ```text
 Raw Data
-    ↓
-Data Cleaning (Python)
     ↓
 EDA & SQL Analysis
     ↓
