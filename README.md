@@ -4,9 +4,9 @@
 **Date:** June 2026  
 **Tools:** SQL (Databricks) | Power BI | Jupyter Notebook
 
-# Insurance Claims Analysis 🇿🇦
+# Insurance Claims Analysis
 
-> **Analyzing 481 South African insurance claims to identify fraud patterns, operational control failures, and insurer financial performance using SQL, Python, and Power BI.**
+> **Analyzing 481 insurance claims to identify fraud patterns, operational control failures, and insurer financial performance using SQL, Python, and Power BI.**
 
 ## 🛠️ Tools
 
@@ -17,7 +17,7 @@
 ## 📊 Dashboard Preview
 
 
-![Dashboard Preview](images/dashboard.png)
+![Dashboard Preview](images/overview.png)
 
 ---
 
